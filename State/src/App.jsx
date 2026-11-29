@@ -3,6 +3,8 @@ import Toggle from "./Toggle";
 import DataFromApi from "./Componets/DataFromApi";
 import Cart from "./Componets/AddToCart";
 
+import PropsAndState from "./Componets/PropsAndState";
+
 const api = fetch("https://jsonplaceholder.typicode.com/posts").then(
   (response) => response.json(),
 );
@@ -66,6 +68,7 @@ const App = () => {
     // </div>
     <div>
       <Cart />
+      <PropsAndState />
       </div>
   );
 };
