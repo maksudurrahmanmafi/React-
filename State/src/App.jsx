@@ -1,9 +1,10 @@
 import { useState } from "react";
+import Product from "./Componets/ProductList/Product.jsx";
 import Toggle from "./Toggle";
 import DataFromApi from "./Componets/DataFromApi";
 import Cart from "./Componets/AddToCart";
 
-import PropsAndState from "./Componets/PropsAndState";
+
 import ProductList from "./Componets/ProductList/ProductList";
 
 const api = fetch("https://jsonplaceholder.typicode.com/posts").then(
@@ -71,6 +72,7 @@ const App = () => {
       {/* <Cart />
       <PropsAndState /> */}
       <ProductList />
+     <Product />
       </div>
   );
 };
